@@ -31,10 +31,12 @@ You can run XMRig directly from terminal, but let's prepare a batch/shell file t
 
 Once opened, you need to edit the file to be as follows:
 ```bash
+cd <xmrig-folder>
 xmrig -a rx/arq -o eu.letshash.it:1817 -u <your-wallet-address> -p @<friendly-name>
 ```
 For example:
 ```bash
+cd C:/xmrig
 xmrig -a rx/arq -o eu.letshash.it:1817 -u WSBCoi49zGKCTWL8XHw3o2BedmzTXKrJrFXXoXnF5daoJmPw8j3uRsnBAwEmqd8rbYE7DX9Xx6vaFgBWVSYTsRgzPr6kC6zGE5R -p @MyMiner
 ```
 
