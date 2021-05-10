@@ -37,3 +37,5 @@ To open existing wallet, ensure that `<wallet-name>` and `<wallet-name>.keys` fi
 
 # Next steps
 Now that your wallet is created, you can mine on a pool or solo. Once both daemon and wallet finish syncing, you should be able to also see your current balance and make transactions.
+- [Pool Mining](WSBC-CLI-Mining-(Pool))
+- Solo Mining (Guide coming soon)
