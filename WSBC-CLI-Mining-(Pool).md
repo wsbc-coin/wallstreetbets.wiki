@@ -60,7 +60,7 @@ XMRig has really extensible configuration - see [XMRig docs](https://xmrig.com/d
 Now you can run XMRig. Right click either `start.cmd` or `xmrig.exe` (depending on how you configured it) and select "Run as Admin" (running as admin improves hashrate with this algorithm).  
 XMRig will now start mining:
 
-![XMRig Running](img/xmrig-running-pool-1.png)
+![XMRig Running](img/xmrig-running-pool-2.png)
 
 # Checking stats
 You can check your stats, payouts etc on the pool website. How exactly depends on the poo - for letshash.it, click "Your stats" tab, and paste your wallet address under "Worker stats & Payment history", and press Lookup. You might need to let miner run for a little bit to see anything.
