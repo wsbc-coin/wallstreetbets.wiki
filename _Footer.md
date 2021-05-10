@@ -1,0 +1,1 @@
+Visit our [Discord](https://discord.gg/S4qFHwfhHt) and [Telegram](https://t.me/wsbctoken) if you have more questions!
