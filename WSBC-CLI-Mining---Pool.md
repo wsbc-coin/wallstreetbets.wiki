@@ -38,7 +38,7 @@ For example:
 xmrig -a rx/arq -o eu.letshash.it:1817 -u WSBCoi49zGKCTWL8XHw3o2BedmzTXKrJrFXXoXnF5daoJmPw8j3uRsnBAwEmqd8rbYE7DX9Xx6vaFgBWVSYTsRgzPr6kC6zGE5R -p @MyMiner
 ```
 
-> Note: `-p @MyMiner` is optional - it will simply set the name on letshash.it website to something you can recognize, which can be useful if you're running multiple mining rigs.
+> Note: `-p @MyMiner` is optional - it will simply set the name on letshash.it website to something you can recognize, which can be useful if you're running multiple mining rigs.  
 > Tip: you can also add ` --cuda` if you want to mine with your Nvidia GPU as well as CPU!
 
 Once done, save the file.
