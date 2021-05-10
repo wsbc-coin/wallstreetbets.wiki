@@ -4,7 +4,7 @@ The benefits of mining pool is that there's less luck involved than with solo mi
 ### Pre-requisites
 This guide assumes you have your wallet address, and wallet files downloaded. If you don't, see [Creating a CLI wallet](Creating-a-CLI-wallet).
 
-Note that neither daemon not wallet needs to be running for solo mining, but you won't see your gains in the wallet until fully synced.
+Note that neither daemon nor wallet needs to be running for solo mining, but you won't see your gains in the wallet until fully synced.
 
 # Choosing a Mining Pool
 You need to pick a pool to join. You can find pools on [MiningPoolStats](https://miningpoolstats.stream/wallstreetbets) or by using `!pools` command in our Discord:
