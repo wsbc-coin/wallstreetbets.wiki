@@ -19,7 +19,7 @@ For the purpose of this tutorial, I picked [letshash.it](https://letshash.it/wsb
 To find the address, you need to go to the pool's website, and find some "getting started" information. In case of letshash.it, you can find a configuration helper under "How to Mine" tab:
 ![Letshash.it Configurator](img/letshashit-address-1.png)
 
-So, in this case of this config, we can see on the left that our address is `eu.letshash.it:1817`. We'll need it in a moment.
+So, in this case of this config, we can see on the right that our address is `eu.letshash.it:1817`. We'll need it in a moment.
 
 # Downloading XMRig
 XMRig is a popular miner that supports mining WSBC. You can download it from its [GitHub Releases](https://github.com/xmrig/xmrig/releases) - pick the correct zip file for your system, and extract it where you please.
