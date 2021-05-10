@@ -63,4 +63,4 @@ XMRig will now start mining:
 ![XMRig Running](img/xmrig-running-pool-2.png)
 
 # Checking stats
-You can check your stats, payouts etc on the pool website. How exactly depends on the poo - for letshash.it, click "Your stats" tab, and paste your wallet address under "Worker stats & Payment history", and press Lookup. You might need to let miner run for a little bit to see anything.
+You can check your stats, payouts etc on the pool website. How exactly depends on the pool you've chosen - for letshash.it, click "Your stats" tab, and paste your wallet address under "Worker stats & Payment history", and press Lookup. You might need to let miner run for a little bit to see anything.
