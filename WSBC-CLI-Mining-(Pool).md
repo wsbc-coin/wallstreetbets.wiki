@@ -56,7 +56,7 @@ XMRig has really extensible configuration - see [XMRig docs](https://xmrig.com/d
 
 ## Run XMRig
 Now you can run XMRig. Right click either `start.cmd` or `xmrig.exe` (depending on how you configured it) and select "Run as Admin" (running as admin improves hashrate with this algorithm).  
-XMRig will not start mining:
+XMRig will now start mining:
 
 ![XMRig Running](img/xmrig-running-pool-1.png)
 
