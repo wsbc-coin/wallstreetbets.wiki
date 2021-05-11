@@ -8,6 +8,7 @@ First, you need to download the wallet files. You can find your latest release [
 
 ## Download bootstrap
 You want your local daemon to be synced, but to reduce the sync time a bit and avoid potential locks around block 3601, we suggest you download bootstrap. There are a few bootstrap mirrors:
+- https://www.mediafire.com/file/18f6eiberl2pxr1/wsbc-bootstrap.rar/file
 - http://downloads.x-delegate.io/
 - https://mega.nz/file/3kwyGbpQ#5om1mdHAb2iWzZt495fhlA3mcGsXb0SXwjaz89z7V2g *Note: Mega has a download limit of 5gb within approx. 7 hours.*
 - https://cloud.189.cn/t/iUZnemj2Qrym *Note: password is `7aoa`.*
