@@ -22,7 +22,7 @@ Now it's time to run your daemon. Go to where you extracted your downloaded Wall
 Daemon needs to be running for your wallet to work, but you do not need to wait for syncing to finish. However, until it's finished, you can't solo mine, make transactions or see your current balance.
 
 ## Creating the wallet
-Once daemon is running, run `wsbc-wallet-cli.exe`. It'll as for wallet file name - you can name it however it makes sense for you. Type in the name, and press enter.  
+Once daemon is running, run `wsbc-wallet-cli.exe`. It'll ask for wallet file name - you can name it however it makes sense for you. Type in the name, and press enter.  
 Then, it'll ask for confirmation. Type in "Y" and hit enter again.  
 Next, it'll ask for wallet file password. Type in your secure password and hit enter - don't worry, it'll not be shown, it'll appear blank but it'll be there. *Note: keep this password private, and note it in your passwords manager!*  
 Now you'll need to confirm your password. Type in the password again and hit enter.  
