@@ -7,7 +7,12 @@ First, you need to download the wallet files. You can find your latest release [
 > Note: Your antivirus might complain and mark it as potential threat. This is to be expected, but you can safely add it to exclusions list - AVs are set to mark any mining software as potential threat.
 
 ## Download bootstrap
-You want your local daemon to be synced, but to reduce the sync time a bit and avoid potential locks around block 3601, we suggest you download bootstrap. There are a few bootstrap mirrors:
+You want your local daemon to be synced, but to reduce the sync time a bit and avoid potential locks around block 3601, we suggest you download bootstrap. You can download bootstrap from the following:
+
+_**Torrent**_:
+- [Torrent from jeffjeffdejeffjeff#0531](downloads/wsbc-bootstrap.torrent)
+
+_**Direct Download**_:
 - https://www.mediafire.com/file/18f6eiberl2pxr1/wsbc-bootstrap.rar/file
 - http://downloads.x-delegate.io/
 - https://mega.nz/file/3kwyGbpQ#5om1mdHAb2iWzZt495fhlA3mcGsXb0SXwjaz89z7V2g *Note: Mega has a download limit of 5gb within approx. 7 hours.*
