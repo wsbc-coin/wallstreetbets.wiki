@@ -10,7 +10,7 @@ First, you need to download the wallet files. You can find your latest release [
 You want your local daemon to be synced, but to reduce the sync time a bit and avoid potential locks around block 3601, we suggest you download bootstrap. You can download bootstrap from the following:
 
 _**Torrent**_:
-- [Torrent from jeffjeffdejeffjeff#0531](downloads/wsbc-bootstrap.torrent)
+- [downloads/wsbc-bootstrap.torrent](downloads/wsbc-bootstrap.torrent) (thanks to *jeffjeffdejeffjeff#0531* for upload)
 
 _**Direct Download**_:
 - https://www.mediafire.com/file/18f6eiberl2pxr1/wsbc-bootstrap.rar/file
